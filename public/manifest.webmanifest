@@ -1,0 +1,25 @@
+{
+  "name": "Allenamento Informatica",
+  "short_name": "Informatica",
+  "description": "Portale delle app offline per prepararsi agli esami scritti di Informatica.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#2b4ec4",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
